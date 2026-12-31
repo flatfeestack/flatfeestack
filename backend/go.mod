@@ -1,6 +1,6 @@
 module backend
 
-go 1.25
+go 1.25.0
 
 require (
 	github.com/MatusOllah/slogcolor v1.7.0
@@ -22,7 +22,7 @@ require (
 	github.com/stripe/stripe-go/v76 v76.25.0
 	github.com/testcontainers/testcontainers-go v0.39.0
 	github.com/testcontainers/testcontainers-go/modules/postgres v0.39.0
-	golang.org/x/text v0.30.0
+	golang.org/x/text v0.39.0
 )
 
 require (
